@@ -20,9 +20,13 @@ hw07/git-base-pokemon
 
 # System files
 __pycache__
+.DS_store
 
 # Temp notebook
 temp.ipynb
 
 # Secure data
 .env
+
+# Github repos
+allrank
